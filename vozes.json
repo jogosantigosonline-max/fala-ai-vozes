@@ -80,14 +80,6 @@
     "descricao": "De Homem-Aranha"
   },
   {
-    "nome": "aranha 2",
-    "comando": "!aranha2",
-    "servico": "Fish Audio",
-    "sotaque": "Neutro",
-    "categoria": "Filmes e Heróis",
-    "descricao": "De Homem-Aranha"
-  },
-  {
     "nome": "ash",
     "comando": "!ash",
     "servico": "Fish Audio",
@@ -109,7 +101,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "Brothers"
   },
   {
     "nome": "bachira",
@@ -168,20 +160,12 @@
     "descricao": "De Bob Esponja"
   },
   {
-    "nome": "bob sponja 2",
-    "comando": "!bobsponja2",
-    "servico": "Fish Audio",
-    "sotaque": "Neutro",
-    "categoria": "Desenhos",
-    "descricao": "De Bob Esponja"
-  },
-  {
     "nome": "bolsonaro",
     "comando": "!bolsonaro",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Personalidades",
-    "descricao": "Político"
+    "descricao": "Ex-presidente do Brasil"
   },
   {
     "nome": "bonner",
@@ -261,7 +245,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "Cavaleiros do Zodíaco"
   },
   {
     "nome": "cell",
@@ -277,7 +261,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "De Chaves"
   },
   {
     "nome": "chaves 2",
@@ -309,7 +293,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "Narrador"
   },
   {
     "nome": "cj",
@@ -477,7 +461,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "Político"
   },
   {
     "nome": "eslen",
@@ -629,7 +613,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Animes",
-    "descricao": "De Dragon Ball"
+    "descricao": "De Dragon Ball Z"
   },
   {
     "nome": "gori",
@@ -693,7 +677,7 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Comunidade",
-    "descricao": ""
+    "descricao": "He-Man"
   },
   {
     "nome": "hermione",
@@ -722,14 +706,6 @@
   {
     "nome": "homer simpson",
     "comando": "!homersimpson",
-    "servico": "Fish Audio",
-    "sotaque": "Neutro",
-    "categoria": "Desenhos",
-    "descricao": "De Os Simpsons"
-  },
-  {
-    "nome": "homer simpson 2",
-    "comando": "!homersimpson2",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Desenhos",
