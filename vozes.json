@@ -372,7 +372,7 @@
     "comando": "!cowbas",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
+    "categoria": "Internet",
     "descricao": "",
     "fish_id": "fe9674388da34ae78434aff023eed687"
   },
@@ -822,7 +822,7 @@
     "comando": "!james",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Internet",
+    "categoria": "Comunidade",
     "descricao": "Voz do James Nerdola",
     "fish_id": "3a24d64af2144eed938c5c00fe62bc8b"
   },
@@ -1848,7 +1848,7 @@
     "comando": "!thryrops",
     "servico": "Fish Audio",
     "sotaque": "Mineiro",
-    "categoria": "Comunidade",
+    "categoria": "Internet",
     "descricao": "",
     "fish_id": "522d73a6aa404f7c85939b594a4b085b"
   },
@@ -2010,7 +2010,7 @@
     "comando": "!zerei",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
+    "categoria": "Internet",
     "descricao": "",
     "fish_id": "a6c8b0b0b23342369c6f50b2f229ff55"
   },
