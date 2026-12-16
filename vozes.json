@@ -1,0 +1,1954 @@
+[
+  {
+    "nome": "abcz",
+    "comando": "!abcz",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "alberto",
+    "comando": "!alberto",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "alexa",
+    "comando": "!alexa",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "alice",
+    "comando": "!alice",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De Resident Evil"
+  },
+  {
+    "nome": "alvin",
+    "comando": "!alvin",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Alvin e os Esquilos"
+  },
+  {
+    "nome": "Amigo",
+    "comando": "!amigo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "anya",
+    "comando": "!anya",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Spy x Family"
+  },
+  {
+    "nome": "aquino",
+    "comando": "!aquino",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Aquino ou las"
+  },
+  {
+    "nome": "aquinov1",
+    "comando": "!aquinov1",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Aquino ou las"
+  },
+  {
+    "nome": "aranha",
+    "comando": "!aranha",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Homem-Aranha"
+  },
+  {
+    "nome": "aranha 2",
+    "comando": "!aranha2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Homem-Aranha"
+  },
+  {
+    "nome": "ash",
+    "comando": "!ash",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Pokémon"
+  },
+  {
+    "nome": "ashley",
+    "comando": "!ashley",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De Resident Evil"
+  },
+  {
+    "nome": "away",
+    "comando": "!away",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "bachira",
+    "comando": "!bachira",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Blue Lock"
+  },
+  {
+    "nome": "barney",
+    "comando": "!barney",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "Voz do Barney Dinossauro"
+  },
+  {
+    "nome": "bender",
+    "comando": "!bender",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "Bender"
+  },
+  {
+    "nome": "bibo",
+    "comando": "!bibo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De O Senhor dos Anéis"
+  },
+  {
+    "nome": "big smoke",
+    "comando": "!bigsmoke",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "Melhor em inglês"
+  },
+  {
+    "nome": "blum",
+    "comando": "!blum",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Blumzeira"
+  },
+  {
+    "nome": "bob sponja",
+    "comando": "!bobsponja",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Bob Esponja"
+  },
+  {
+    "nome": "bob sponja 2",
+    "comando": "!bobsponja2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Bob Esponja"
+  },
+  {
+    "nome": "bolsonaro",
+    "comando": "!bolsonaro",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Político"
+  },
+  {
+    "nome": "bonner",
+    "comando": "!bonner",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "bora",
+    "comando": "!bora",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Bora Zerar"
+  },
+  {
+    "nome": "braum",
+    "comando": "!braum",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De League of Legends"
+  },
+  {
+    "nome": "buzz",
+    "comando": "!buzz",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Buzz"
+  },
+  {
+    "nome": "cadu-medium",
+    "comando": "!cadu",
+    "servico": "Offline",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "capitao",
+    "comando": "!capitao",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Tropa de Elite"
+  },
+  {
+    "nome": "carlinhos",
+    "comando": "!carlinhos",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Meme da internet"
+  },
+  {
+    "nome": "cartman",
+    "comando": "!cartman",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De South Park"
+  },
+  {
+    "nome": "casimiro",
+    "comando": "!casimiro",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Streamer"
+  },
+  {
+    "nome": "cdz",
+    "comando": "!cdz",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "cell",
+    "comando": "!cell",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Dragon Ball"
+  },
+  {
+    "nome": "chaves",
+    "comando": "!chaves",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "chaves 2",
+    "comando": "!chaves2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Chaves"
+  },
+  {
+    "nome": "chris",
+    "comando": "!chris",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Todo Mundo Odeia o Chris"
+  },
+  {
+    "nome": "chris 2",
+    "comando": "!chris2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Todo Mundo Odeia o Chris"
+  },
+  {
+    "nome": "cid moreira",
+    "comando": "!cidmoreira",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "cj",
+    "comando": "!cj",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "Melhor em inglês"
+  },
+  {
+    "nome": "colleti",
+    "comando": "!colleti",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Rafael Colleti"
+  },
+  {
+    "nome": "contos terror",
+    "comando": "!contosterror",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "coragem",
+    "comando": "!coragem",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Coragem, o Cão Covarde"
+  },
+  {
+    "nome": "coringa",
+    "comando": "!coringa",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "Da DC Comics"
+  },
+  {
+    "nome": "cortella",
+    "comando": "!cortella",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Filósofo"
+  },
+  {
+    "nome": "cortella 2",
+    "comando": "!cortella2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Filósofo"
+  },
+  {
+    "nome": "cowbas",
+    "comando": "!cowbas",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "craque neto",
+    "comando": "!craqueneto",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Craque Neto"
+  },
+  {
+    "nome": "criança",
+    "comando": "!crianca",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "cristiano ronaldo",
+    "comando": "!cristianoronaldo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Jogador de futebol"
+  },
+  {
+    "nome": "deadpool",
+    "comando": "!deadpool",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Deadpool"
+  },
+  {
+    "nome": "dean",
+    "comando": "!dean",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Sobrenatural"
+  },
+  {
+    "nome": "dg",
+    "comando": "!dg",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "dilma",
+    "comando": "!dilma",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "dino",
+    "comando": "!dino",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "Dino"
+  },
+  {
+    "nome": "dio",
+    "comando": "!dio",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jojo's"
+  },
+  {
+    "nome": "dona florinda",
+    "comando": "!donaflorinda",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Chaves"
+  },
+  {
+    "nome": "dora",
+    "comando": "!dora",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Dora a Aventureira"
+  },
+  {
+    "nome": "dumbledore",
+    "comando": "!dumbledore",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Harry Potter"
+  },
+  {
+    "nome": "eneas",
+    "comando": "!eneas",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "eslen",
+    "comando": "!eslen",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "evellyn",
+    "comando": "!evellyn",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De League of Legends"
+  },
+  {
+    "nome": "evil morty",
+    "comando": "!evilmorty",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Rick and Morty"
+  },
+  {
+    "nome": "faustão",
+    "comando": "!faustao",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Apresentador de TV"
+  },
+  {
+    "nome": "fernando gil",
+    "comando": "!fernandogil",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "fluttershy",
+    "comando": "!fluttershy",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De My Little Pony"
+  },
+  {
+    "nome": "fluttershy 2",
+    "comando": "!fluttershy2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De My Little Pony"
+  },
+  {
+    "nome": "freezaptpt",
+    "comando": "!freezaptpt",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Dragon Ball"
+  },
+  {
+    "nome": "galvao bueno",
+    "comando": "!galvaobueno",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Narrador esportivo"
+  },
+  {
+    "nome": "gandalf",
+    "comando": "!gandalf",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De O Senhor dos Anéis"
+  },
+  {
+    "nome": "gay",
+    "comando": "!gay",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "geralt",
+    "comando": "!geralt",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De The Witcher"
+  },
+  {
+    "nome": "globinho",
+    "comando": "!globinho",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Vinheta de TV"
+  },
+  {
+    "nome": "globo reporter",
+    "comando": "!globo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "gohan",
+    "comando": "!gohan",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Dragon Ball"
+  },
+  {
+    "nome": "gojo",
+    "comando": "!gojo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "gojo 2",
+    "comando": "!gojo2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "gojo 3",
+    "comando": "!gojo3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "goku",
+    "comando": "!goku",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Dragon Ball"
+  },
+  {
+    "nome": "gori",
+    "comando": "!gori",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Gorizon"
+  },
+  {
+    "nome": "grafica",
+    "comando": "!grafica",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "greg",
+    "comando": "!greg",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Todo Mundo Odeia o Chris"
+  },
+  {
+    "nome": "guimaraes",
+    "comando": "!guimaraes",
+    "servico": "Fish Audio",
+    "sotaque": "Mineiro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "guina",
+    "comando": "!guina",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "gumball",
+    "comando": "!gumball",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De O Incrível Mundo Gumball"
+  },
+  {
+    "nome": "harry",
+    "comando": "!harry",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Harry Potter"
+  },
+  {
+    "nome": "he man",
+    "comando": "!heman",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "hermione",
+    "comando": "!hermione",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Harry Potter"
+  },
+  {
+    "nome": "hika inoue",
+    "comando": "!hikainoue",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Seraph of the End"
+  },
+  {
+    "nome": "hinata",
+    "comando": "!hinata",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "homer simpson",
+    "comando": "!homersimpson",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Os Simpsons"
+  },
+  {
+    "nome": "homer simpson 2",
+    "comando": "!homersimpson2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Os Simpsons"
+  },
+  {
+    "nome": "ibere",
+    "comando": "!ibere",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Manual do Mundo"
+  },
+  {
+    "nome": "ikki",
+    "comando": "!ikki",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "Voz do Ikki de Fênix"
+  },
+  {
+    "nome": "impacto",
+    "comando": "!impacto",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "irmaodojorel",
+    "comando": "!irmaodojorel",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Irmão do Jorel"
+  },
+  {
+    "nome": "isabela",
+    "comando": "!isabela",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Outras vozes",
+    "descricao": "Voz feminina"
+  },
+  {
+    "nome": "itoshi sae",
+    "comando": "!itoshisae",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Blue Lock"
+  },
+  {
+    "nome": "jailson",
+    "comando": "!jailson",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "james",
+    "comando": "!james",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do James Nerdola"
+  },
+  {
+    "nome": "jarvis",
+    "comando": "!jarvis",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Homem de Ferro"
+  },
+  {
+    "nome": "jessie",
+    "comando": "!jessie",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz da Jessie"
+  },
+  {
+    "nome": "jj",
+    "comando": "!jj",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "joaofrango",
+    "comando": "!joaofrango",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do João Frango"
+  },
+  {
+    "nome": "jorge igor",
+    "comando": "!jorgeigor",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "jotaro",
+    "comando": "!jotaro",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jojo's"
+  },
+  {
+    "nome": "julius",
+    "comando": "!julius",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Todo Mundo Odeia o Chris"
+  },
+  {
+    "nome": "kaiba",
+    "comando": "!kaiba",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Yu-Gi-Oh!"
+  },
+  {
+    "nome": "kakashi",
+    "comando": "!kakashi",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "kid",
+    "comando": "!kid",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "kiko",
+    "comando": "!kiko",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Chaves"
+  },
+  {
+    "nome": "klim",
+    "comando": "!klim",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Klim"
+  },
+  {
+    "nome": "kontrole",
+    "comando": "!kontrole",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Klim"
+  },
+  {
+    "nome": "kratos",
+    "comando": "!kratos",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De God of War"
+  },
+  {
+    "nome": "kratosstr",
+    "comando": "!kratosstr",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De God of War"
+  },
+  {
+    "nome": "latrel",
+    "comando": "!latrel",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "Voz do Latrel"
+  },
+  {
+    "nome": "lawliet",
+    "comando": "!lawliet",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Death Note"
+  },
+  {
+    "nome": "lawliet 2",
+    "comando": "!lawliet2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Death Note"
+  },
+  {
+    "nome": "leon",
+    "comando": "!leon",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De Resident Evil"
+  },
+  {
+    "nome": "luigi",
+    "comando": "!luigi",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Luigi Mario"
+  },
+  {
+    "nome": "luiz",
+    "comando": "!luiz",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Luiz Mamaco Gamer"
+  },
+  {
+    "nome": "lula",
+    "comando": "!lula",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "lula 2",
+    "comando": "!lula2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Político"
+  },
+  {
+    "nome": "lula molusco",
+    "comando": "!lulamolusco",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Lula Molusco"
+  },
+  {
+    "nome": "lux",
+    "comando": "!lux",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De League of Legends"
+  },
+  {
+    "nome": "madagascar",
+    "comando": "!madagascar",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Madagascar"
+  },
+  {
+    "nome": "maito gai",
+    "comando": "!maitogai",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "maito gai triste",
+    "comando": "!maitogaitriste",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "majinboo",
+    "comando": "!majinboo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "Voz do Majin Boo"
+  },
+  {
+    "nome": "mamaco louco",
+    "comando": "!mamacolouco",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Macaco Louco (mamaco louco)"
+  },
+  {
+    "nome": "mano brown",
+    "comando": "!manobrown",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Rapper"
+  },
+  {
+    "nome": "manoel gomes",
+    "comando": "!manoelgomes",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Meme da internet"
+  },
+  {
+    "nome": "mario",
+    "comando": "!mario",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Mario Bross"
+  },
+  {
+    "nome": "masha",
+    "comando": "!masha",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "mate",
+    "comando": "!mate",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Carros"
+  },
+  {
+    "nome": "mcqueen",
+    "comando": "!mcqueen",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Carros"
+  },
+  {
+    "nome": "megumi",
+    "comando": "!megumi",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "michael caio",
+    "comando": "!michaelcaio",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Eu, a Patroa e as Crianças"
+  },
+  {
+    "nome": "michael jackson",
+    "comando": "!michaeljackson",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Cantor"
+  },
+  {
+    "nome": "michael jackson 2",
+    "comando": "!michaeljackson2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Cantor"
+  },
+  {
+    "nome": "michael jackson 3",
+    "comando": "!michaeljackson3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Cantor"
+  },
+  {
+    "nome": "mickey",
+    "comando": "!mickey",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Mickey Mouse"
+  },
+  {
+    "nome": "miku",
+    "comando": "!miku",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Vocaloid"
+  },
+  {
+    "nome": "miku 2",
+    "comando": "!miku2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Vocaloid"
+  },
+  {
+    "nome": "miku 3",
+    "comando": "!miku3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "Vocaloid"
+  },
+  {
+    "nome": "misa amane",
+    "comando": "!misaamane",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Death Note"
+  },
+  {
+    "nome": "mita",
+    "comando": "!mita",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De MiSide"
+  },
+  {
+    "nome": "mitsuri",
+    "comando": "!mitsuri",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Demon Slayer"
+  },
+  {
+    "nome": "monark",
+    "comando": "!monark",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "mortal kombat",
+    "comando": "!mortalkombat",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "Melhor com palavras únicas"
+  },
+  {
+    "nome": "mrbeast",
+    "comando": "!mrbeast",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "nando moura",
+    "comando": "!nandomoura",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "narrador historias",
+    "comando": "!narradorhistorias",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "narrador picapau",
+    "comando": "!narradorpicapau",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "naruto",
+    "comando": "!naruto",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "naruto 2",
+    "comando": "!naruto2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "naruto 3",
+    "comando": "!naruto3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "navi",
+    "comando": "!navi",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De Zelda (inglês)"
+  },
+  {
+    "nome": "neymar",
+    "comando": "!neymar",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Jogador de futebol"
+  },
+  {
+    "nome": "nhinho",
+    "comando": "!nhinho",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "nico",
+    "comando": "!nico",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Nicholas Vucan"
+  },
+  {
+    "nome": "padrinhos magicos",
+    "comando": "!padrinhosmagico",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "pato donald",
+    "comando": "!patodonald",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Da Disney"
+  },
+  {
+    "nome": "patolino",
+    "comando": "!patolino",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Looney Tunes"
+  },
+  {
+    "nome": "patria",
+    "comando": "!patria",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De The Boys"
+  },
+  {
+    "nome": "patrick",
+    "comando": "!patrick",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Patrick Estrela"
+  },
+  {
+    "nome": "Paulinho Gogó",
+    "comando": "!paulinhogogo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "paulinholoko",
+    "comando": "!paulinholoko",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "peppapig",
+    "comando": "!peppapig",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz da Peppa Pig"
+  },
+  {
+    "nome": "pernalonga",
+    "comando": "!pernalonga",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Looney Tunes"
+  },
+  {
+    "nome": "pernalonga 2",
+    "comando": "!pernalonga2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Looney Tunes"
+  },
+  {
+    "nome": "pernalonga 3",
+    "comando": "!pernalonga3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Looney Tunes"
+  },
+  {
+    "nome": "peter griffin",
+    "comando": "!petergriffin",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Family Guy"
+  },
+  {
+    "nome": "picapau",
+    "comando": "!picapau",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Pica-Pau"
+  },
+  {
+    "nome": "pinoquio",
+    "comando": "!pinoquio",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Filmes e Heróis",
+    "descricao": "De Shrek"
+  },
+  {
+    "nome": "plankton",
+    "comando": "!plankton",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Bob Esponja"
+  },
+  {
+    "nome": "popeye",
+    "comando": "!popeye",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "porchat",
+    "comando": "!porchat",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "primo",
+    "comando": "!primo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do PrimoWit"
+  },
+  {
+    "nome": "pumba",
+    "comando": "!pumba",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Pumba"
+  },
+  {
+    "nome": "rarity",
+    "comando": "!rarity",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De My Little Pony"
+  },
+  {
+    "nome": "ratinha",
+    "comando": "!ratinha",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Rod"
+  },
+  {
+    "nome": "raul gil",
+    "comando": "!raulgil",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "raulseixas",
+    "comando": "!raul",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "rex",
+    "comando": "!rex",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Rex"
+  },
+  {
+    "nome": "rick",
+    "comando": "!rick",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Rick and Morty"
+  },
+  {
+    "nome": "rick 2",
+    "comando": "!rick2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Rick and Morty"
+  },
+  {
+    "nome": "rochele",
+    "comando": "!rochele",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Todo Mundo Odeia o Chris"
+  },
+  {
+    "nome": "rock lee",
+    "comando": "!rocklee",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "rod",
+    "comando": "!rod",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Rod"
+  },
+  {
+    "nome": "roxxele",
+    "comando": "!roxxele",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "saga",
+    "comando": "!saga",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "Voz do Saga de gemeos"
+  },
+  {
+    "nome": "Salsicha.",
+    "comando": "!salsicha",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "sam",
+    "comando": "!sam",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Sobrenatural"
+  },
+  {
+    "nome": "saocipriano",
+    "comando": "!saocipriano",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "sasuke",
+    "comando": "!sasuke",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "satoru gojo",
+    "comando": "!satorugojo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "sbt",
+    "comando": "!sbt",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Emissora de TV"
+  },
+  {
+    "nome": "scooby doo",
+    "comando": "!scoobydoo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Scooby-Doo"
+  },
+  {
+    "nome": "scooby doo 2",
+    "comando": "!scoobydoo2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Scooby-Doo"
+  },
+  {
+    "nome": "seanderson",
+    "comando": "!seanderson",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Tentando Platinar"
+  },
+  {
+    "nome": "seiya",
+    "comando": "!seiya",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "Voz do Seiya de Pegasus"
+  },
+  {
+    "nome": "serjão berranteiro",
+    "comando": "!serjaoberranteiro",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Meme da internet"
+  },
+  {
+    "nome": "serjão foguetes",
+    "comando": "!serjaofoguetes",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Divulgador científico"
+  },
+  {
+    "nome": "seu madruga",
+    "comando": "!seumadruga",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Chaves"
+  },
+  {
+    "nome": "shinobu",
+    "comando": "!shinobu",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Demon Slayer"
+  },
+  {
+    "nome": "silvio santos",
+    "comando": "!silviosantos",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "soldados",
+    "comando": "!soldados",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz dos Soldados"
+  },
+  {
+    "nome": "sonic",
+    "comando": "!sonic",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De Sonic"
+  },
+  {
+    "nome": "sr madruga",
+    "comando": "!srmadruga",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "sr omar",
+    "comando": "!sromar",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "Senhor Omar"
+  },
+  {
+    "nome": "srdonizildo",
+    "comando": "!srdonizildo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do Sr Donizildo"
+  },
+  {
+    "nome": "srsirigueijo",
+    "comando": "!srsirigueijo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Bob Esponja"
+  },
+  {
+    "nome": "stitch",
+    "comando": "!stitch",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Stitch"
+  },
+  {
+    "nome": "sukuna",
+    "comando": "!sukuna",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "sukuna 2",
+    "comando": "!sukuna2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "sukuna 3",
+    "comando": "!sukuna3",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Jujutsu Kaisen"
+  },
+  {
+    "nome": "sunny",
+    "comando": "!sunny",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De My Little Pony"
+  },
+  {
+    "nome": "super xandão",
+    "comando": "!superxandao",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Streamer"
+  },
+  {
+    "nome": "tche",
+    "comando": "!tche",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Internet",
+    "descricao": "Voz do OSupertchê"
+  },
+  {
+    "nome": "teto",
+    "comando": "!teto",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Música",
+    "descricao": "UTAU / Vocaloid"
+  },
+  {
+    "nome": "theodore",
+    "comando": "!theodore",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De Alvin e os Esquilos"
+  },
+  {
+    "nome": "thryrops",
+    "comando": "!thryrops",
+    "servico": "Fish Audio",
+    "sotaque": "Mineiro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "tiao",
+    "comando": "!tiao",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Meme da internet"
+  },
+  {
+    "nome": "tiktok",
+    "comando": "!tiktok",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Outras vozes",
+    "descricao": "Voz do TikTok"
+  },
+  {
+    "nome": "timao",
+    "comando": "!timao",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Timão"
+  },
+  {
+    "nome": "tropa d eleite narração",
+    "comando": "!tropadeleitenar",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "tsunade",
+    "comando": "!tsunade",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "tutube",
+    "comando": "!tutube",
+    "servico": "Fish Audio",
+    "sotaque": "Nordestino",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "twilight",
+    "comando": "!twilight",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "De My Little Pony"
+  },
+  {
+    "nome": "vegeta",
+    "comando": "!vegeta",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "vinheteiro",
+    "comando": "!vinheteiro",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Personalidades",
+    "descricao": "Youtuber"
+  },
+  {
+    "nome": "vovojuju",
+    "comando": "!vovojuju",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz da Vovó Juju"
+  },
+  {
+    "nome": "voz grossa",
+    "comando": "!vozgrossa",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "waldo",
+    "comando": "!waldo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "waldo 2",
+    "comando": "!waldo2",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Narradores",
+    "descricao": "Narrador"
+  },
+  {
+    "nome": "walterwhite",
+    "comando": "!walterwhite",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Séries de TV",
+    "descricao": "De Breaking Bad"
+  },
+  {
+    "nome": "woody",
+    "comando": "!woody",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Desenhos",
+    "descricao": "Voz do Woody"
+  },
+  {
+    "nome": "xuxa",
+    "comando": "!xuxa",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "zabuza",
+    "comando": "!zabuza",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Naruto"
+  },
+  {
+    "nome": "zeca",
+    "comando": "!zeca",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "zerei",
+    "comando": "!zerei",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Comunidade",
+    "descricao": ""
+  },
+  {
+    "nome": "zerotwo",
+    "comando": "!zerotwo",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Animes",
+    "descricao": "De Darling in the Franxx"
+  },
+  {
+    "nome": "ziggs",
+    "comando": "!ziggs",
+    "servico": "Fish Audio",
+    "sotaque": "Neutro",
+    "categoria": "Games",
+    "descricao": "De League of Legends"
+  }
+]
