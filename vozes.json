@@ -69,7 +69,8 @@
     "sotaque": "Neutro",
     "categoria": "Internet",
     "descricao": "Voz do Aquino ou las",
-    "fish_id": "371765ba4ab543298b743c2fdb2ef22a"
+    "fish_id": "371765ba4ab543298b743c2fdb2ef22a",
+    "canal": "https://www.youtube.com/@Retrofutebolclube"
   },
   {
     "nome": "aquinov1",
@@ -1329,7 +1330,8 @@
     "sotaque": "Neutro",
     "categoria": "Internet",
     "descricao": "Voz do Nicholas Vucan",
-    "fish_id": "3d9b79895cc445b2b0fac2b427176261"
+    "fish_id": "3d9b79895cc445b2b0fac2b427176261",
+    "canal": "https://www.youtube.com/@NicholasVucan"
   },
   {
     "nome": "padrinhos magicos",
@@ -1573,7 +1575,8 @@
     "sotaque": "Neutro",
     "categoria": "Internet",
     "descricao": "Voz do Rod",
-    "fish_id": "f2fd0785d5324926ad8f2161f56b3900"
+    "fish_id": "f2fd0785d5324926ad8f2161f56b3900",
+    "canal": "https://www.youtube.com/@rodrigo_unk"
   },
   {
     "nome": "roxxele",
@@ -1850,9 +1853,10 @@
     "comando": "!thryrops",
     "servico": "Fish Audio",
     "sotaque": "Mineiro",
-    "categoria": "Comunidade",
-    "descricao": "",
-    "fish_id": "522d73a6aa404f7c85939b594a4b085b"
+    "categoria": "Internet",
+    "descricao": "YouTuber",
+    "fish_id": "522d73a6aa404f7c85939b594a4b085b",
+    "canal": "https://www.youtube.com/@thyrops"
   },
   {
     "nome": "tiao",
@@ -2012,9 +2016,10 @@
     "comando": "!zerei",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
-    "descricao": "",
-    "fish_id": "a6c8b0b0b23342369c6f50b2f229ff55"
+    "categoria": "Internet",
+    "descricao": "YouTuber",
+    "fish_id": "a6c8b0b0b23342369c6f50b2f229ff55",
+    "canal": "https://www.youtube.com/@Zerei0game"
   },
   {
     "nome": "zerotwo",
