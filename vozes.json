@@ -4,8 +4,8 @@
     "comando": "!abcz",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
-    "descricao": "",
+    "categoria": "Inscritos",
+    "descricao": "Inscrito",
     "fish_id": "e87ff798e74f4bef969a87cd7eb271cb"
   },
   {
@@ -45,12 +45,12 @@
     "fish_id": "97c9af2420154aa4a08d4eff7424b5c0"
   },
   {
-    "nome": "Amigo",
-    "comando": "!amigo",
+    "nome": "allan",
+    "comando": "!allan",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
-    "descricao": "",
+    "categoria": "Inscritos",
+    "descricao": "Inscrito",
     "fish_id": "32ebecc740da4f14b7d64a5e5fb913d8"
   },
   {
@@ -76,7 +76,7 @@
     "comando": "!aquinov1",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Internet",
+    "categoria": "Comunidade",
     "descricao": "Voz do Aquino ou las",
     "fish_id": "3cf1b56878fd43c9af002ae8ec2af090"
   },
@@ -373,8 +373,9 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Internet",
-    "descricao": "",
-    "fish_id": "fe9674388da34ae78434aff023eed687"
+    "descricao": "YouTuber",
+    "fish_id": "fe9674388da34ae78434aff023eed687",
+    "canal": "https://www.youtube.com/@cowbas"
   },
   {
     "nome": "craque neto",
@@ -678,8 +679,8 @@
     "comando": "!guimaraes",
     "servico": "Fish Audio",
     "sotaque": "Mineiro",
-    "categoria": "Comunidade",
-    "descricao": "",
+    "categoria": "Inscritos",
+    "descricao": "Inscrito",
     "fish_id": "bffd4b3246df4f74b7f731f620beeea9"
   },
   {
@@ -822,8 +823,8 @@
     "comando": "!james",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Comunidade",
-    "descricao": "Voz do James Nerdola",
+    "categoria": "Inscritos",
+    "descricao": "Inscrito",
     "fish_id": "3a24d64af2144eed938c5c00fe62bc8b"
   },
   {
@@ -1507,8 +1508,9 @@
     "servico": "Fish Audio",
     "sotaque": "Neutro",
     "categoria": "Internet",
-    "descricao": "Voz do Rod",
-    "fish_id": "d48a4280bebd4560a2b83c0bd452a012"
+    "descricao": "YouTuber",
+    "fish_id": "d48a4280bebd4560a2b83c0bd452a012",
+    "canal": "https://www.youtube.com/@ratazanga"
   },
   {
     "nome": "raul gil",
@@ -1758,7 +1760,7 @@
     "comando": "!srdonizildo",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Internet",
+    "categoria": "Comunidade",
     "descricao": "Voz do Sr Donizildo",
     "fish_id": "61e67803cb9840b8bf539934cc62b0bd"
   },
@@ -1848,7 +1850,7 @@
     "comando": "!thryrops",
     "servico": "Fish Audio",
     "sotaque": "Mineiro",
-    "categoria": "Internet",
+    "categoria": "Comunidade",
     "descricao": "",
     "fish_id": "522d73a6aa404f7c85939b594a4b085b"
   },
@@ -2010,7 +2012,7 @@
     "comando": "!zerei",
     "servico": "Fish Audio",
     "sotaque": "Neutro",
-    "categoria": "Internet",
+    "categoria": "Comunidade",
     "descricao": "",
     "fish_id": "a6c8b0b0b23342369c6f50b2f229ff55"
   },
